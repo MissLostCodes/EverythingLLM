@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-chroma
+langchain-google-genai
+chromadb
+huey
+redis
+python-multipart
+langchain-text-splitters
